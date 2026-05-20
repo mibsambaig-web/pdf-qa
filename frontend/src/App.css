@@ -1,0 +1,134 @@
+* {margin: 0; padding: 0; box-sizing: border-box;}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  width: 480px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+}
+
+.header {
+  background: #6c47ff;
+  padding: 16px 20px;
+  border-radius: 16px 16px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  font-size: 28px;
+}
+
+.title {
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.subtitle {
+  color: #d4c9ff;
+  font-size: 12px;
+}
+
+.upload-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.upload-area input {
+  font-size: 14px;
+}
+
+.upload-area button {
+  padding: 10px 24px;
+  background: #6c47ff;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message { display: flex; }
+.message.user { justify-content: flex-end; }
+.message.assistant { justify-content: flex-start; }
+
+.bubble {
+  max-width: 75%;
+  padding: 10px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.message.user .bubble {
+  background: #6c47ff;
+  color: white;
+  border-radius: 18px 18px 4px 18px;
+}
+
+.message.assistant .bubble {
+  background: #f0f2f5;
+  color: #1a1a1a;
+  border-radius: 18px 18px 18px 4px;
+}
+
+.input-row {
+  padding: 12px 16px;
+  border-top: 1px solid #f0f2f5;
+  display: flex;
+  gap: 8px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 24px;
+  border: 1px solid #e0e0e0;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-row button {
+  padding: 10px 20px;
+  border-radius: 24px;
+  background: #6c47ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
